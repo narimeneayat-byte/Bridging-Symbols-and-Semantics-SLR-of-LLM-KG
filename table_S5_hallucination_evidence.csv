@@ -1,0 +1,26 @@
+﻿Study,Primary Class,Evidence Code,Basis of the Code
+Shu et al. (shu2024knowledge),3,C,"Compared with ablations and embedding or GNN models; no KG-free LLM baseline. F1, AUC, accuracy."
+Piao et al. (piao2024toward),3,C,Schema-only baseline vs. the proposed method with and without the query enhancer; accuracy over repeated runs. Entity hallucinations can persist in generated queries.
+KnowGPT (zhang2024knowgpt),3,B,"Compared with GPT-3.5 and GPT-4 zero-shot without KG; accuracy on CommonsenseQA, OpenBookQA and MedQA."
+KnowledgeNavigator (guo2024knowledgenavigator),3,B,Compared with LLM-only baselines; Hits@1 on MetaQA and WebQSP; manual error analysis separates hallucination from relation-selection and reasoning errors.
+Dai et al. (dai2025large),3,B,Compared with omitting the subgraph; exact match; noisy subgraphs can introduce false information.
+FlexKG (fu2025flexkg),3,B,"Compared with LLM-only baselines (GPT-4, ChatGPT, LLaMA-2-70B-Chat, Davinci-003); Hits@1."
+GUMRec (yang2024chain),3,D,"No evaluation of the effect of a KG; recommendation and explanation metrics, human ranking and case studies."
+LKIRF (zhou2024enhancing),3,B,"Compared with GPT-3.5 alone on WHYACT; accuracy, precision, recall, F1; qualitative inspection of paths."
+BNKG (10925106),4,C,"Compared with other KG-based recommenders, ablations and noise injection; no KG-free baseline. Recall@20, NDCG@20."
+XLR-KGDD (bedi2025xlr),4,B,"Diagnosis compared with BioBERT, ClinicalBERT and RoBERTa without KG; explanations reviewed qualitatively by one clinician only (level D for explanations)."
+DUAL (Wang et al.) (WANG2025305),5,B,"In-context example selection compared with a 0-shot reference and other selection methods; BLEURT, ROUGE-L; human evaluation on 20 pairs."
+Shi et al. (shi2025fusing),5,B,Compared with fine-tuned BART alone and T5 on WebNLG and EventNarrative; qualitative examples with fewer omissions.
+KG-CTG (anand2023kg),5,B,"Same fine-tuned LLMs with vs. without KG relations; gain for Alpaca, drop for LLaMA, near-neutral for Vicuna; METEOR, ROUGE."
+KELDaR (li-etal-2024-framework),6,B,"Compared with IO, CoT and CoT+SC baselines without KG; exact match on WebQSP and CWQ."
+AdaptBot (singh2025adaptbot),7,B,Compared with the LLM alone on 30 recipes; success rate and ingredient overlap increase with the KG and further with human feedback.
+Kumar et al. (kumar2025multi),7,C,"Quantitative scores on KG-validated GPT-4 triples, with no non-KG baseline."
+Shami et al. (shami2025fact),7,C,"Accuracy against gold labels on FactBench, YAGO and DBpedia; no KG-free comparison."
+GraphCheck (chen-etal-2025-graphcheck),7,B,Balanced accuracy gain over base models without KG on fact-checking benchmarks.
+Giarelis et al. (giarelis2024unified),7,D,Subjective Likert ratings from 25 participants and an illustrative example.
+GoG (xugenerate),8,B,"Compared with IO, CoT and CoT+SC baselines without KG; Hits@1 on WebQSP and CWQ; error analysis includes hallucination."
+AutoMEX (fan2025automex),8,C,"Query accuracy, option F1, task success and tensile tests, with no no-KG ablation baseline."
+Reasoning with Graphs (han-etal-2025-reasoning),8,B,"Compared with vanilla, CoT, ToT, GoT, self-consistency and least-to-most baselines without explicit graph, and graph ablations; accuracy."
+KG-Agent (jiang2024kg),8,B,"Compared with Davinci-003, ChatGPT and GPT-4 without KG, and closed-book models on open-domain QA; Hits@1, F1, exact match."
+BEAR (yu2023bear),2,D,Only the volume of the generated KG and a qualitative check on one illustrative case; no factual-quality metric.
+CS-KG 2.0 (dessi2025cs),1,D,No QA or reasoning evaluation and no baseline without KG; SPARQL examples only.
