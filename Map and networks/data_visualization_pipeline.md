@@ -8,7 +8,7 @@ To visualize the geographic distribution and publication volume per country, we 
 
 1. **Data Preparation:**
 
-   * From our primary dataset (`country_collaboration_counts_excel.csv`), we extracted the list of countries along with their total collaboration/publication counts.
+   * From our primary dataset (`country_collaboration_counts.csv`), we extracted the list of countries along with their total collaboration/publication counts.
 
    * Country names were standardized (e.g., uniform capitalization and consistent naming conventions) to ensure accurate geocoding.
 
