@@ -15,7 +15,7 @@ The Boolean queries were constructed by combining distinct concept groups using 
 * **Group 3 — Sub-tasks and Application Domains:**
   `"knowledge graph"`, `"KG"`, `"knowledge base"`, `"ontology"`, `"entity extraction"`, `"ontology creation"`, `"event detection"`, `"multi-hop reasoning"`, `"knowledge maintenance"`, `"fact-checking"`, `"human-in-the-loop"`
 
-## 2. Summary of Retrieved Records by Database
+## 2. Summary of Retrieved Records by Database (Table A)
 
 | Database | Search Date | Fields Searched | Filters Applied | Records Retrieved | 
 | ----- | ----- | ----- | ----- | ----- | 
