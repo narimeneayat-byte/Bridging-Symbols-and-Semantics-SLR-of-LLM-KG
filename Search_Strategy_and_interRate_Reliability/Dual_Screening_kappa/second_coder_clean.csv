@@ -1,0 +1,13 @@
+﻿ID,Ref,Title,File to read,taxonomy_class,direction,kg_role,human_involvement
+I04,37,KG-CTG: citation generation through knowledge graph-guided large language models,KG_CTG.pdf,5,KG→LLM,evidence,none
+I08,41,Saeq: Semantic anomaly event quantifier for event detection and judgement in social media.,SAEQ.pdf,1,LLM→KG,target,none
+I11,44,Bear: Revolutionizing service domain knowledge graph construction with llm,BEAR.pdf,1,LLM→KG,constraint,none
+I14,49,Up to date: automatic updating knowledge graphs using LLMs,Up to date.pdf,2,LLM→KG,target,none
+I18,54,Large language models can better understand knowledge graphs than we thought,Large language models can better understand knowledge graphs than we.pdf,3,KG→LLM,evidence,none
+I19,56,Chain-of-thought prompting empowered generative user modeling for personalized recommendation,Chain_of_thought prompting empowered generative user modeling for personalized recommendation.pdf,3,KG→LLM,evidence,none
+I20,57,BNKG: BERT-based Non-sampling Knowledge Graph Enhanced Recommendation,BNKG_BERT-based_Non_sampling_Knowledge_Graph_Enhanced_Recommendation.pdf,4,KG→LLM,evidence,none
+I22,59,Fusing graph structural information with pre-trained generative model for knowledge graph-to-text generation,Fusing graph structural information with pre_trained generative model for knowledge graph-to-text generation.pdf,5,KG→LLM,evidence,none
+I24,64,A framework of knowledge graph-enhanced large language model based on question decomposition and atomic retrieval.,A framework of knowledge graph-enhanced large language model based on ques.pdf,6,KG→LLM,evidence,none
+I27,67,GraphCheck: Breaking long-term text barriers with extracted knowledge graph-powered fact-checking,GraphCheck.pdf,7,LLM→KG,Ephemeral graph,none
+I32,72,Reasoning with graphs: Structuring implicit knowledge to enhance LLMs reasoning.,Reasoning with graphs.pdf,8,both,Ephemeral graph,none
+I34,74,Knowledge graph validation by integrating llms and human-in-the-loop.,Knowledge graph validation by integrating llms and human_in_the_loop..pdf,9,LLM→KG,target,central
