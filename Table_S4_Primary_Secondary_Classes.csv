@@ -1,0 +1,35 @@
+﻿Study,Citation_Key,Paradigm,Primary_Class_ID,Primary_Class,Secondary_Classes,Secondary_Count
+CS-KG 2.0,dessi2025cs,(i) LLM-assisted KG construction and evolution,1,KG Construction & Enrichment,6,1
+KEGI,han2024knowledge,(i) LLM-assisted KG construction and evolution,1,KG Construction & Enrichment,,0
+Wu et al.,wu2025automatic,(i) LLM-assisted KG construction and evolution,1,KG Construction & Enrichment,,0
+LEKGQE,chen2025lightweight,(i) LLM-assisted KG construction and evolution,1,KG Construction & Enrichment,,0
+OntoEnhance,zhuang2023knowledge,(i) LLM-assisted KG construction and evolution,1,KG Construction & Enrichment,,0
+SAEQ,lu2025saeq,(i) LLM-assisted KG construction and evolution,1,KG Construction & Enrichment,,0
+Up-To-Date,hatem2024up,(i) LLM-assisted KG construction and evolution,2,Autonomous Knowledge Evolution,7,1
+BEAR,yu2023bear,(i) LLM-assisted KG construction and evolution,2,Autonomous Knowledge Evolution,"1, 3, 6, 7",4
+TwoStepChat,xu2024knowledge,(i) LLM-assisted KG construction and evolution,2,Autonomous Knowledge Evolution,"1, 7, 9",3
+LKIRF,zhou2024enhancing,(ii) KG-enhanced LLMs,3,Prompt-based KG Injection,"1, 2",2
+KnowGPT,zhang2024knowgpt,(ii) KG-enhanced LLMs,3,Prompt-based KG Injection,1,1
+Shu et al.,shu2024knowledge,(ii) KG-enhanced LLMs,3,Prompt-based KG Injection,1,1
+Piao et al.,piao2024toward,(ii) KG-enhanced LLMs,3,Prompt-based KG Injection,,0
+KnowledgeNavigator,guo2024knowledgenavigator,(ii) KG-enhanced LLMs,3,Prompt-based KG Injection,,0
+FlexKG,fu2025flexkg,(ii) KG-enhanced LLMs,3,Prompt-based KG Injection,,0
+Dai et al.,dai2025large,(ii) KG-enhanced LLMs,3,Prompt-based KG Injection,,0
+GUMRec,yang2024chain,(ii) KG-enhanced LLMs,3,Prompt-based KG Injection,,0
+BNKG,10925106,(ii) KG-enhanced LLMs,4,Fine-tuning-based KG Integration,,0
+XLR-KGDD,bedi2025xlr,(ii) KG-enhanced LLMs,4,Fine-tuning-based KG Integration,"1, 5",2
+DUAL (Wang et al.),WANG2025305,(ii) KG-enhanced LLMs,5,KG-to-Text Generation,,0
+Shi et al.,shi2025fusing,(ii) KG-enhanced LLMs,5,KG-to-Text Generation,,0
+KG-CTG,anand2023kg,(ii) KG-enhanced LLMs,5,KG-to-Text Generation,"1, 3",2
+KELDaR,li-etal-2024-framework,(iii) Synergistic bidirectional collaboration,6,Reasoning and QA on KG,,0
+AdaptBot,singh2025adaptbot,(iii) Synergistic bidirectional collaboration,7,Evaluation and Quality Control,"6, 9",2
+Kumar et al.,kumar2025multi,(iii) Synergistic bidirectional collaboration,7,Evaluation and Quality Control,,0
+Shami et al.,shami2025fact,(iii) Synergistic bidirectional collaboration,7,Evaluation and Quality Control,,0
+GraphCheck,chen-etal-2025-graphcheck,(iii) Synergistic bidirectional collaboration,7,Evaluation and Quality Control,,0
+Giarelis et al.,giarelis2024unified,(iii) Synergistic bidirectional collaboration,7,Evaluation and Quality Control,,0
+GoG,xugenerate,(iii) Synergistic bidirectional collaboration,8,KG-Augmented Agents,,0
+AutoMEX,fan2025automex,(iii) Synergistic bidirectional collaboration,8,KG-Augmented Agents,,0
+KG-Agent,jiang2024kg,(iii) Synergistic bidirectional collaboration,8,KG-Augmented Agents,,0
+Reasoning with Graphs,han-etal-2025-reasoning,(iii) Synergistic bidirectional collaboration,8,KG-Augmented Agents,,0
+ExtracTable,john2025human,(i) LLM-assisted KG construction and evolution,9,HitL Mechanisms,2,1
+Tsaneva et al.,tsaneva2025knowledge,(i) LLM-assisted KG construction and evolution,9,HitL Mechanisms,7,1
