@@ -1,0 +1,6 @@
+﻿Variable,N,Agreements,Disagreements,Agreement_Pct,Cohens_Kappa
+taxonomy_class,12,11,1,91.7,0.906
+direction,12,10,2,83.3,0.736
+kg_role,12,10,2,83.3,0.727
+human_involvement,12,12,0,100.0,1.0
+Mean Kappa (4 variables),,,,,0.842

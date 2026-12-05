@@ -1,0 +1,6 @@
+﻿ID,Reference,Method,Variable,Coder_1,Coder_2
+I11,Ref 44,BEAR,taxonomy_class,2,1
+I11,Ref 44,BEAR,kg_role,target,constraint
+I20,Ref 57,BNKG,direction,both,KG→LLM
+I27,Ref 67,GraphCheck,direction,both,LLM→KG
+I27,Ref 67,GraphCheck,kg_role,evidence,Ephemeral graph
